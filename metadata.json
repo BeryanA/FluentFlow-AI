@@ -1,0 +1,7 @@
+{
+  "name": "FluentFlow AI Coach v1.0.0",
+  "description": "An advanced English pronunciation coach using Gemini 3 to provide prescriptive, non-IPA feedback and real-time shadowing tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
